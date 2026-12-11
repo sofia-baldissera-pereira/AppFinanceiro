@@ -1,0 +1,63 @@
+body {
+    align-items: center;
+    text-align: center;
+    background-color: #fdcbea;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #341238;;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.divForm {
+    width: fit-content;
+    padding: 10px 20px;
+    background-color: #f6a3d6;
+    border-radius: 10px;
+    border: 1px solid #f6a3d6;
+    margin: 20px auto;
+    display: flex;
+    box-shadow: 0 0 4px black;
+    flex-direction: column;
+    align-items: center;
+}
+
+input {
+    width: 200px;
+    height: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    border: 1px solid rgb(255, 255, 255);
+    cursor: pointer;
+    box-shadow: 0 0 4px black;
+}
+
+input:hover {
+    box-shadow: 0 0 6px black;
+    transition: ease-in-out 100ms;
+}
+
+.btn {
+    width: 100px;
+    height: 25px;
+    border-radius: 10px ;
+    border: none;
+    box-shadow: 0 0 4px black;;
+    margin: 10px;
+    background-color: rgb(241, 194, 234) ;
+    transition: ease-in-out 100ms;
+    cursor: pointer;
+}
+
+.btn:hover {
+    box-shadow: 0 0 6px black;
+    background-color: #fa54ba;
+    transition: ease-in-out 200ms;
+}
+img {
+    height: 45px;
+    width: auto;
+    opacity: 0.5;
+    
+}

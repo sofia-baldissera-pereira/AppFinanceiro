@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Gastos</title>
+    <link rel="stylesheet" href="index.css">
+    <script type="module" src="index.js"></script> <!--defer para executar o js depois do htlm-->
+</head>
+<body>
+    <a class="linkRelatorios" href="../Relatorios/relatorio.html"><button class="btnRelatorios">RELATÓRIOS</button></a>
+    <a class="linkVoltar" href="../Login/login.html"><button class="btnVoltar">VOLTAR</button></a>
+    <div>
+        <div class="BemVindoDeVolta">
+            <h1 id="h1"></h1>
+        </div>
+        <div id="divForm" class="divForm">
+
+            <h2>Registre seu gasto, de novo...</h2>
+
+            <form action="" id="formGasto">
+                <input class="inputClass" id="valorId" type="number" placeholder="Gasto" required> <br>
+
+                <select id="categoria" required>
+                    <option value="">Selecione uma categoria</option>
+                </select> <br>
+
+                <input class="inputClass" id="descricaoId" type="text" placeholder="Descrição"> <br>
+                <input class="inputSubmit" type="submit" value="ADICIONAR"> <br>
+            </form>
+        </div>
+
+        <div class="divUltimosGastos">
+            <h2>Gastos Recentes:</h2>
+            <div class="listaUltimosGastos" id="listaUltimosGastos">
+                <h3></h3>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

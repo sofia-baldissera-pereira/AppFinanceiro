@@ -1,0 +1,131 @@
+body {
+    align-items: center;
+    text-align: center;
+    background-color: #fdcbea;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #341238;;
+}
+
+.divForm {
+    width: fit-content;
+    padding: 10px 20px;
+    background-color: #f6a3d6;
+    border-radius: 10px;
+    border: 1px solid #f6a3d6;
+    margin: 20px auto;
+    display: flex;
+    box-shadow: 0 0 4px black;
+    flex-direction: column;
+    align-items: center;
+}
+
+input, select {
+    margin: 15px;
+}
+
+.inputClass {
+    width: 200px;
+    height: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    border: 1px solid rgb(255, 255, 255);
+    cursor: pointer;
+    box-shadow: 0 0 4px black;
+}
+.inputClass:hover {
+    box-shadow: 0 0 6px black;
+    transition: ease-in-out 100ms;
+}
+
+select {
+    cursor: pointer;
+    width: 205px;
+    height: 25px;
+    border-radius: 10px ;
+    border: 1px solid rgb(255, 255, 255);
+    box-shadow: 0 0 4px black;
+}
+
+select:hover {
+    box-shadow: 0 0 6px black;
+    transition: ease-in-out 100ms;
+}
+
+.inputSubmit {
+    width: 100px;
+    height: 25px;
+    border-radius: 10px ;
+    border: none;
+    box-shadow: 0 0 4px black;;
+    margin: 10px;
+    background-color: rgb(241, 194, 234) ;
+    transition: ease-in-out 100ms;
+    cursor: pointer;
+}
+
+.inputSubmit:hover {
+    box-shadow: 0 0 6px black;
+    background-color: #fa54ba;
+    transition: ease-in-out 200ms;
+
+}
+
+.BemVindoDeVolta {
+    background-image: url("Nota.png");
+    background-size: cover;       /* Preenche a área sem distorcer */
+    background-position: center;  /* Centraliza a imagem */
+    background-repeat: no-repeat; /* Não repete a imagem */
+    padding: 40px;
+    color: #341238;
+    border-radius: 20px;
+}
+
+.divUltimosGastos {
+    width: fit-content;
+    padding: 10px 10px;
+    background-color: #f6a3d6;
+    border-radius: 10px;
+    border: 1px solid #f6a3d6;
+    margin: 10px auto;
+    display: flex;
+    flex-direction: column;
+    color: #341238b6;
+    font-size: small;
+    line-height: 0.5;
+}
+
+.listaUltimosGastos {
+    text-align: left;
+    padding-left: 20px;
+    margin: 0;
+}
+
+.btnRelatorios, .btnVoltar {
+    width: 100px;
+    height: 25px;
+    border-radius: 10px ;
+    border: none;
+    box-shadow: 0 0 4px black;;
+    margin: 10px;
+    background-color: rgb(241, 194, 234) ;
+    transition: ease-in-out 100ms;
+    cursor: pointer;
+}
+
+.btnRelatorios:hover, .btnVoltar:hover {
+    box-shadow: 0 0 6px black;
+    background-color: #fa54ba;
+    transition: ease-in-out 200ms;
+}
+/*Alinhar o botão a direita*/
+a {
+    display: block;
+    text-align: right;
+    margin: 0;
+}
+
+/* Alinhar o botão a esquerda
+.linkVoltar {
+    display: block;
+    text-align: left;
+} */

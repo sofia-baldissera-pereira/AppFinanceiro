@@ -1,0 +1,90 @@
+body {
+    align-items: center;
+    text-align: center;
+    background-color: #fdcbea;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #341238;
+    margin: 0;
+}
+
+.divCards {
+    display: flex;
+    flex-wrap: wrap; /*card quebrarem pra linha de baixo */
+    gap: 16px;
+    justify-content: center;
+    gap: 16px;
+    padding: 20px; 
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
+.cardCategoria {
+    background-color: #f3d7ff;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    width: 200px;
+    border: none;
+    box-shadow: 0 0 4px black;
+    flex: 0 1 220px;
+
+    
+}
+
+.cardAmarelo {
+    background-color: #fdf5cb;
+
+}
+
+.cardVerde {
+    background-color: #cbfdce;
+    
+}
+
+.cardVermelho {
+    background-color: #fdcdcb;
+    
+}
+
+.btnVoltar {
+     width: 100px;
+    height: 25px;
+    border-radius: 10px ;
+    border: none;
+    box-shadow: 0 0 4px black;;
+    margin: 10px;
+    background-color: rgb(241, 194, 234) ;
+    transition: ease-in-out 100ms;
+    cursor: pointer;
+}
+
+.btnVoltar:hover {
+    box-shadow: 0 0 6px black;
+    background-color: #fa54ba;
+    transition: ease-in-out 200ms;
+}
+
+.linkVoltar {
+    display: block;
+    text-align: left;
+}
+
+.barra {
+    height: 8px;
+    background: rgba(52, 18, 56, 0.12);
+    border-radius: 999px;
+    overflow: hidden;
+    margin: 10px 0 6px;
+}
+
+/* configurar a barra de limite */
+.cardVerde    { --cor-status: #3fbf6f; }
+.cardAmarelo  { --cor-status: #f2b705; }
+.cardVermelho { --cor-status: #e5484d; }
+
+.barraPreenchida {
+    width: 0;
+    height: 100%;
+    border-radius: 999px;
+    background: var(--cor-status, #3fbf6f);
+    transition: width 400ms ease;
+}

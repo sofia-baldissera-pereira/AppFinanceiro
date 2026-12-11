@@ -1,0 +1,25 @@
+{
+  "categoria": [
+    {
+      "id": "1",
+      "nome": "Alimentação",
+      "limite": 120
+    },
+    {
+      "id": "2",
+      "nome": "Transporte",
+      "limite": 40
+    },
+    {
+      "id": "3",
+      "nome": "Lazer",
+      "limite": 100
+    },
+    {
+      "id": "4",
+      "nome": "Academia",
+      "limite": 120
+    }
+  ],
+  "gastos": []
+}
