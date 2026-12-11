@@ -20,5 +20,5 @@ form.addEventListener('submit', async function(event) {
         return;
     }
 
-    window.location.href = '../TelaInicial/Index.html';
+    window.location.href = '../TelaInicial/index.html';
 })
