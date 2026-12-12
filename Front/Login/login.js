@@ -17,6 +17,7 @@ form.addEventListener('submit', async function(event) {
     if(error) {
         alert('E-mail ou senha incorretos.');
         console.error(error);
+        form.reset();
         return;
     }
 
