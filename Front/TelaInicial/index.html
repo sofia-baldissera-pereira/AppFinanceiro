@@ -1,42 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadastro de Gastos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="index.css">
-    <script type="module" src="index.js"></script> <!--defer para executar o js depois do htlm-->
+    <script type="module" src="index.js"></script>
 </head>
 <body>
-    <a class="linkRelatorios" href="../Relatorios/relatorio.html"><button class="btnRelatorios">RELATÓRIOS</button></a>
-    <a class="linkVoltar" href="../Login/login.html"><button class="btnVoltar">VOLTAR</button></a>
-    <div>
-        <div class="BemVindoDeVolta">
-            <h1 id="h1"></h1>
-        </div>
-        <div id="divForm" class="divForm">
+    <nav class="nav">
+        <a href="../Login/login.html">← Voltar</a>
+        <a href="../Relatorios/relatorio.html">Relatórios</a>
+    </nav>
 
-            <h2>Registre seu gasto, de novo...</h2>
+    <header class="divHeader">
+        <h1>Olá, Sofia</h1>
+        <p>Registre um novo gasto</p>
+    </header>
 
-            <form action="" id="formGasto">
-                <input class="inputClass" id="valorId" type="number" placeholder="Gasto" required> <br>
+    <div id="divForm" class="divForm">
+        <form action="" id="formGasto">
+            <label for="valorId">Valor (R$)</label>
+            <input class="inputClass" id="valorId" type="text" placeholder="0,00" inputmode="decimal" pattern="[0-9]+([,\.][0-9]+)?" required>
 
-                <select id="categoria" required>
-                    <option value="">Selecione uma categoria</option>
-                </select> <br>
+            <label for="categoria">Categoria</label>
+            <select id="categoria" required>
+                <option value="">Selecione uma categoria</option>
+            </select>
 
-                <input class="inputClass" id="descricaoId" type="text" placeholder="Descrição"> <br>
-                <input class="inputSubmit" type="submit" value="ADICIONAR"> <br>
-            </form>
-        </div>
+            <label for="descricaoId">Descrição</label>
+            <input class="inputClass" id="descricaoId" type="text" placeholder="Opcional">
 
-        <div class="divUltimosGastos">
-            <h2>Gastos Recentes:</h2>
-            <div class="listaUltimosGastos" id="listaUltimosGastos">
-                <h3></h3>
-            </div>
-        </div>
+            <input class="inputSubmit" type="submit" value="Adicionar">
+        </form>
+    </div>
 
+    <div class="divUltimosGastos">
+        <h2>Gastos recentes</h2>
+        <div class="listaUltimosGastos" id="listaUltimosGastos"></div>
     </div>
 </body>
 </html>

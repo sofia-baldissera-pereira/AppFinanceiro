@@ -9,12 +9,6 @@ if (erroSessao || !session) {
 
 
 const form = document.getElementById('formGasto');
-
-//Inserindo texto no h1
-const h1 = document.getElementById('h1');
-const user = "Sofia";
-h1.textContent = `Gastando outra vez, ${user}`;
-
 //Listar Categorias:
 
 async function ListarCategorias() {
@@ -47,7 +41,8 @@ await ListarCategorias();
 //Cadastrar um gasto novo
 form.addEventListener('submit', async function(event) {
     event.preventDefault();
-    const valor = document.getElementById('valorId').value;
+    const valor = document.getElementById('valorId');
+    const valorConvertido = parseFloat(valor.value.replace(',', '.'));
     const categoria = document.getElementById('categoria').value;
     const descricao = document.getElementById('descricaoId').value;
 
@@ -61,7 +56,7 @@ form.addEventListener('submit', async function(event) {
 
     const novoGasto = {
         user_id: user.id,
-        valor: Number(valor),
+        valor: Number(valorConvertido),
         categoria_id: Number(categoria),
         descricao: descricao
     };
@@ -99,12 +94,26 @@ async function ListarUltimosGastos() {
     const lista = document.getElementById('listaUltimosGastos');
     lista.innerHTML = '';
 
+    if (gastos.length === 0) {
+        lista.innerHTML = '<p style="color:#6f6674">Nenhum gastos registrado</p>';
+        return;
+    }
+
     gastos.forEach(gasto => {
-        const opcao = document.createElement('h3');
+        
+        const nomeCategoria = gasto.categorias?.nome || 'Não encontrada';
+        const valorFormatado = Number(gasto.valor).toLocaleString('pt-BR', {
+            style: 'currency',
+            currency: 'BRL'
+        });
 
-        opcao.textContent = `R$ ${gasto.valor} - Categoria: ${gasto.categorias?.nome || 'Não encontrada'}`;
+        const item = document.createElement('div');
+        item.classList.add('itemGasto');
+        item.innerHTML = `
+        <span class="categoria">${nomeCategoria}</span>
+        <span class="valor">${valorFormatado}</span>`;
 
-        lista.appendChild(opcao);
+        lista.appendChild(item);
     });
 }
 

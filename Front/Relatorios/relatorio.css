@@ -1,9 +1,9 @@
 body {
     align-items: center;
     text-align: center;
-    background-color: #fdcbea;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color: #341238;
+    background-color: #FAFAF9;
+    color: #1F1A21;
+    font: inherit;
     margin: 0;
 }
 

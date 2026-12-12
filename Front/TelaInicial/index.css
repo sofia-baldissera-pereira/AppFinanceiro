@@ -1,131 +1,174 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     align-items: center;
     text-align: center;
-    background-color: #fdcbea;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color: #341238;;
+    background-color: #FAFAF9;
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+    color: #1F1A21;
+    line-height: 1.5;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 24px 0 0;
+}
+
+.nav a {
+    color: #6f6674;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 150ms;
+}
+
+.nav a:hover{
+    color: #b4467e;
+}
+
+.divHeader {
+    max-width: 440px;
+    margin: 40px auto 24px;
+    text-align: left;
+}
+
+.divHeader h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.divHeader p {
+    margin: 4px 0 0;
+    font-weight: 400;
+    color: #6f6674;
 }
 
 .divForm {
-    width: fit-content;
-    padding: 10px 20px;
-    background-color: #f6a3d6;
-    border-radius: 10px;
-    border: 1px solid #f6a3d6;
-    margin: 20px auto;
-    display: flex;
-    box-shadow: 0 0 4px black;
-    flex-direction: column;
-    align-items: center;
+    max-width: 440px;
+    padding: 28px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    border:  1px solid #ece7ea;
+    margin: 0 auto 24px;
+    display: block;
+    box-shadow: none;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin: 18px 0 6px;
+    font-size: 0.8rem;
+    color: #6f6674;
+}
+
+.divForm label:first-child {
+    margin-top: 0;
 }
 
 input, select {
-    margin: 15px;
+    margin: 0;
 }
 
-.inputClass {
-    width: 200px;
-    height: 20px;
-    margin: 10px;
+input::placeholder {
+    color: #8f8695;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #b4467e;
+    box-shadow: 0 0 0 3px rgba(180, 70, 126, 0.12);
+}
+/* focus é para quando os campos estiverem selecionados */
+
+.inputClass, select {
+    width: 100%;
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid #ece7ea;
     border-radius: 10px;
-    border: 1px solid rgb(255, 255, 255);
+    background-color: #ffffff;
+    box-shadow: none;
+    font: inherit;
+    font-size: 0.95rem;
+    color: #1f1a21;
     cursor: pointer;
-    box-shadow: 0 0 4px black;
+    transition: border-color 150ms, box-shadow 150ms;
 }
-.inputClass:hover {
-    box-shadow: 0 0 6px black;
-    transition: ease-in-out 100ms;
-}
-
-select {
-    cursor: pointer;
-    width: 205px;
-    height: 25px;
-    border-radius: 10px ;
-    border: 1px solid rgb(255, 255, 255);
-    box-shadow: 0 0 4px black;
-}
-
-select:hover {
-    box-shadow: 0 0 6px black;
-    transition: ease-in-out 100ms;
+.inputClass:hover, select:hover {
+    border-color: #d9c9d3;
 }
 
 .inputSubmit {
-    width: 100px;
-    height: 25px;
-    border-radius: 10px ;
+    width: 100%;
+    height: 44px;
+    margin: 24px 0 0;
     border: none;
-    box-shadow: 0 0 4px black;;
-    margin: 10px;
-    background-color: rgb(241, 194, 234) ;
-    transition: ease-in-out 100ms;
+    border-radius: 10px;
+    background-color: #b4467e;
+    box-shadow: none;
+    color: #ffffff;
+    font: inherit;
+    font-weight: 500;
     cursor: pointer;
+    transition: background-color 150ms;
 }
 
 .inputSubmit:hover {
-    box-shadow: 0 0 6px black;
-    background-color: #fa54ba;
-    transition: ease-in-out 200ms;
+    background-color: #9a3a6b;
+    box-shadow: none;
 
-}
-
-.BemVindoDeVolta {
-    background-image: url("Nota.png");
-    background-size: cover;       /* Preenche a área sem distorcer */
-    background-position: center;  /* Centraliza a imagem */
-    background-repeat: no-repeat; /* Não repete a imagem */
-    padding: 40px;
-    color: #341238;
-    border-radius: 20px;
 }
 
 .divUltimosGastos {
-    width: fit-content;
-    padding: 10px 10px;
-    background-color: #f6a3d6;
-    border-radius: 10px;
-    border: 1px solid #f6a3d6;
-    margin: 10px auto;
-    display: flex;
-    flex-direction: column;
-    color: #341238b6;
-    font-size: small;
-    line-height: 0.5;
+    max-width: 440px;
+    margin: 0 auto 40px;
+    padding: 24px 28px 12px;
+    background-color: #ffffff;
+    border: 1px solid #ece7ea;
+    border-radius: 12px;
+    box-shadow: none;
+    display: block;
+    font-size: 1rem;
+    line-height: 1.5;
+    text-align: left;
+}
+.divUltimosGastos h2,
+.divUltimosGastos h3 {
+    margin: 0 0 8px; /* margin: superior, esquerda e direita, inferior */
+    font-size: 1rem;
+    font-weight: 600;
 }
 
 .listaUltimosGastos {
-    text-align: left;
-    padding-left: 20px;
     margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
-.btnRelatorios, .btnVoltar {
-    width: 100px;
-    height: 25px;
-    border-radius: 10px ;
-    border: none;
-    box-shadow: 0 0 4px black;;
-    margin: 10px;
-    background-color: rgb(241, 194, 234) ;
-    transition: ease-in-out 100ms;
-    cursor: pointer;
+.itemGasto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #ece7ea;
 }
 
-.btnRelatorios:hover, .btnVoltar:hover {
-    box-shadow: 0 0 6px black;
-    background-color: #fa54ba;
-    transition: ease-in-out 200ms;
-}
-/*Alinhar o botão a direita*/
-a {
-    display: block;
-    text-align: right;
-    margin: 0;
+.itemGasto:last-child {
+    border-bottom: none;
 }
 
-/* Alinhar o botão a esquerda
-.linkVoltar {
-    display: block;
-    text-align: left;
-} */
+.itemGasto .categoria {
+    fonr-size: 0.95rem
+}
+
+.itemGasto .valor {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums; /*faz com que cada digito de 1 a 9 tenha a mesma largura */
+}
