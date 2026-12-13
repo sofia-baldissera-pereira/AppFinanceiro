@@ -2,46 +2,82 @@ body {
     align-items: center;
     text-align: center;
     background-color: #FAFAF9;
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
     color: #1F1A21;
-    font: inherit;
+    line-height: 1.5;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 24px 0 0;
+    max-width: 1080px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.nav a {
+    color: #6f6674;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 150ms;
+}
+
+.nav a:hover{
+    color: #b4467e;
+}
+
+.divHeader {
+    max-width: 440px;
+    margin: 40px auto 24px;
+    text-align: left;
+}
+
+.divHeader h1 {
     margin: 0;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #6f6674;
 }
 
 .divCards {
     display: flex;
     flex-wrap: wrap; /*card quebrarem pra linha de baixo */
-    gap: 16px;
     justify-content: center;
     gap: 16px;
     padding: 20px; 
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    max-width: 1080px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .cardCategoria {
-    background-color: #f3d7ff;
-    border-radius: 10px;
+    background-color: #FFFFFF;
+    border-radius: 25px;
     padding: 20px;
     margin: 10px;
-    width: 200px;
+    width: 220px;
     border: none;
-    box-shadow: 0 0 4px black;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.115);
     flex: 0 1 220px;
-
+    border-top: 10px solid;
     
 }
 
 .cardAmarelo {
-    background-color: #fdf5cb;
+    border-top-color: #f5e286;
 
 }
 
 .cardVerde {
-    background-color: #cbfdce;
+    border-top-color: #97f79d;
     
 }
 
 .cardVermelho {
-    background-color: #fdcdcb;
+    border-top-color: #f7928f;
     
 }
 

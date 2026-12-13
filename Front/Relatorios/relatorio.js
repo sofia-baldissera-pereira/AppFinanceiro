@@ -28,6 +28,12 @@ async function listaCategoriaRelatorio() {
     .from('gastos')
     .select('categoria_id, valor');
 
+    //formatar valor
+    const moeda = valor => Number(valor).toLocaleString('pt-BR', {
+        style: 'currency',
+        currency: 'BRL'
+    });
+
     if(erroGastos) {
         console.error('Erro ao listar gastos:', erroGastos);
         return;
@@ -53,12 +59,13 @@ async function listaCategoriaRelatorio() {
         const card = document.createElement('div');
         card.classList.add('cardCategoria');
 
+        const disponivel = limite - total;
         card.innerHTML = `
         <h3>${categoria.nome}</h3>
-        <p>Limite: R$ ${categoria.limite}</p>
-        <p>Total gasto: R$ ${total}</p>
-        <p>Valor disponivel: R$ ${categoria.limite - total}</p>
-        <div class="barra"><div class="barraPreenchida" style="width: 84%"></div></div>`
+        <p>Limite: ${moeda(limite)}</p>
+        <p>Total gasto: ${moeda(total)}</p>
+        <p>Valor disponivel: ${moeda(disponivel)}</p>
+        <div class="barra"><div class="barraPreenchida"></div></div>`
 
         if (total > categoria.limite) {
             card.classList.add('cardVermelho');

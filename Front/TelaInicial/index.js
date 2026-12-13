@@ -41,8 +41,13 @@ await ListarCategorias();
 //Cadastrar um gasto novo
 form.addEventListener('submit', async function(event) {
     event.preventDefault();
+
+    //recebendo os dados
     const valor = document.getElementById('valorId');
-    const valorConvertido = parseFloat(valor.value.replace(',', '.'));
+    const valorConvertido = Math.round(
+        Number(valor.value.replace(',', '.')) * 100
+    );
+
     const categoria = document.getElementById('categoria').value;
     const descricao = document.getElementById('descricaoId').value;
 
@@ -56,7 +61,7 @@ form.addEventListener('submit', async function(event) {
 
     const novoGasto = {
         user_id: user.id,
-        valor: Number(valorConvertido),
+        valor: Number(valorConvertido / 100), //divide por 100 pra enviar o valor sem alteração pro banco
         categoria_id: Number(categoria),
         descricao: descricao
     };
@@ -101,17 +106,20 @@ async function ListarUltimosGastos() {
 
     gastos.forEach(gasto => {
         
-        const nomeCategoria = gasto.categorias?.nome || 'Não encontrada';
-        const valorFormatado = Number(gasto.valor).toLocaleString('pt-BR', {
+        const moeda = valor => Number(valor).toLocaleString('pt-BR', {
             style: 'currency',
-            currency: 'BRL'
+            currency: 'BRL',
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2 //essas duas ultimas linhas definem que devem ser exibidas 2 casas decimais
         });
+
+        const nomeCategoria = gasto.categorias?.nome || 'Não encontrada';
 
         const item = document.createElement('div');
         item.classList.add('itemGasto');
         item.innerHTML = `
         <span class="categoria">${nomeCategoria}</span>
-        <span class="valor">${valorFormatado}</span>`;
+        <span class="valor">${moeda(gasto.valor)}</span>`;
 
         lista.appendChild(item);
     });
